@@ -1,0 +1,3 @@
+Successfully built the ESP32 MQ-2 Gas Monitor dashboard firmware.
+The firmware is located at: .pio\build\esp32doit-devkit-v1\firmware.bin
+The ESP32 will create a WiFi access point named MQ2-GAS-MONITOR with password 12345678 and host the dashboard at 192.168.4.1.
